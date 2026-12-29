@@ -44,3 +44,4 @@ The project was simulated using Wokwi.
 Conclusion
 
 The IoT Temperature Monitoring System successfully measures and displays temperature and humidity using ESP32 and DHT22.
+https://wokwi.com/projects/484757863020876801
